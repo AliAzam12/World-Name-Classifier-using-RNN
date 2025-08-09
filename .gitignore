@@ -1,0 +1,8 @@
+.venv/
+__pycache*/
+.ruff_cache/
+poetry.lock
+
+.env
+
+src/evaluator.py
